@@ -1,4 +1,4 @@
-#Welcome to the Make-it-real!
+# Welcome to Make It Real!
 
 ## What is make it real?
 - Make it real is a site where users can post things that they have made for people to purchase.
